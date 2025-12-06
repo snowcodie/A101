@@ -24,8 +24,8 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
               <Shield className="w-8 h-8 text-green-400" />
             </div>
             <div>
-              <h3 className="text-xl font-bold text-white">SSL Certificate</h3>
-              <p className="text-sm text-gray-400">Secure Socket Layer Certificate</p>
+              <h3 className="text-xl font-bold text-gray-900 dark:text-white">SSL Certificate</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400">Secure Socket Layer Certificate</p>
             </div>
           </div>
           
@@ -57,7 +57,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-blue-500/10 rounded-lg border border-blue-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-blue-400">Subject</span> is who the certificate belongs to - like the website's ID card!
           </p>
         </div>
@@ -77,7 +77,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-purple-500/10 rounded-lg border border-purple-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-purple-400">Issuer</span> is who created and signed this certificate - like a trusted authority!
           </p>
         </div>
@@ -101,7 +101,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-green-500/10 rounded-lg border border-green-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-green-400">Validity</span> shows when the certificate is active - like an expiration date!
           </p>
         </div>
@@ -129,7 +129,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-yellow-500/10 rounded-lg border border-yellow-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-yellow-400">Public Key</span> is used to encrypt data - everyone can see it, but only the private key can decrypt!
           </p>
         </div>
@@ -156,7 +156,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-red-500/10 rounded-lg border border-red-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-red-400">Signature</span> proves this certificate is authentic - like a seal of approval!
           </p>
         </div>
@@ -174,7 +174,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
             <label className="text-sm font-medium text-cyan-400 block mb-2">Subject Alternative Names</label>
             <div className="flex flex-wrap gap-2">
               {certificate.extensions.subjectAltName.map((name, idx) => (
-                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs rounded-full border border-cyan-500/30">
+                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-gray-900 dark:text-cyan-300 text-xs font-medium rounded-full border border-cyan-500/30">
                   {name}
                 </span>
               ))}
@@ -185,7 +185,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
             <label className="text-sm font-medium text-cyan-400 block mb-2">Key Usage</label>
             <div className="flex flex-wrap gap-2">
               {certificate.extensions.keyUsage.map((usage, idx) => (
-                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs rounded-full border border-cyan-500/30">
+                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-gray-900 dark:text-cyan-300 text-xs font-medium rounded-full border border-cyan-500/30">
                   {usage}
                 </span>
               ))}
@@ -196,7 +196,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
             <label className="text-sm font-medium text-cyan-400 block mb-2">Extended Key Usage</label>
             <div className="flex flex-wrap gap-2">
               {certificate.extensions.extendedKeyUsage.map((usage, idx) => (
-                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-cyan-300 text-xs rounded-full border border-cyan-500/30">
+                <span key={idx} className="px-3 py-1 bg-cyan-500/20 text-gray-900 dark:text-cyan-300 text-xs font-medium rounded-full border border-cyan-500/30">
                   {usage}
                 </span>
               ))}
@@ -205,7 +205,7 @@ export default function SSLVisualizer({ certificate }: SSLVisualizerProps) {
         </div>
         
         <div className="mt-4 p-3 bg-cyan-500/10 rounded-lg border border-cyan-500/20">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-gray-700 dark:text-gray-400">
             💡 <span className="font-semibold text-cyan-400">Extensions</span> define what this certificate can be used for - like special permissions!
           </p>
         </div>
@@ -251,8 +251,8 @@ function InfoRow({
 
   return (
     <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-      <label className="text-sm font-medium text-gray-400 sm:w-1/3">{label}</label>
-      <div className={`flex-1 p-2 bg-black/20 rounded border ${colorClasses[color]}`}>
+      <label className="text-sm font-medium text-gray-600 dark:text-gray-400 sm:w-1/3">{label}</label>
+      <div className={`flex-1 p-2 bg-gray-100 dark:bg-black/20 rounded border ${colorClasses[color]}`}>
         <span className={`text-sm ${colorClasses[color].split(' ')[0]} ${mono ? 'font-mono text-xs break-all' : ''}`}>
           {value}
         </span>

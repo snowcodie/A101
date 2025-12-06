@@ -15,27 +15,7 @@ export async function POST(request: NextRequest) {
 
     if (!apiKey) {
       return NextResponse.json({
-        analysis: `# Complexity Analysis (Demo Mode)
-
-**Time Complexity:** Unable to analyze (OpenAI API key not configured)
-
-**Space Complexity:** Unable to analyze (OpenAI API key not configured)
-
-## Setup Instructions
-
-To enable AI-powered analysis:
-1. Get an API key from https://platform.openai.com/api-keys
-2. Create a \`.env.local\` file in the project root
-3. Add: \`OPENAI_API_KEY=your_key_here\`
-4. Restart the development server
-
-## Manual Analysis Tips
-
-For now, analyze your code manually:
-- Count nested loops for time complexity (nested = multiplication)
-- Check for auxiliary data structures for space complexity
-- Look for recursive calls (may use O(n) stack space)
-`,
+        analysis: `OpenAI API key is not configured. This is an open source project - please set up your own OpenAI API key to use this feature.`,
       });
     }
 

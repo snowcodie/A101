@@ -41,7 +41,7 @@ export default function SSLPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white p-8">
+    <div className="min-h-screen bg-white dark:bg-gradient-to-br dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 text-gray-900 dark:text-white p-8">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="mb-8">
@@ -76,8 +76,8 @@ export default function SSLPage() {
               }}
               className={`flex items-center gap-2 px-4 py-2 rounded-lg border-2 transition-all ${
                 currentStep === num
-                  ? 'bg-green-500/20 border-green-500 text-green-400'
-                  : 'bg-gray-800/50 border-gray-700 text-gray-400 hover:border-gray-600'
+                  ? 'bg-green-500/20 border-green-500 text-green-400 dark:text-green-400'
+                  : 'bg-gray-100 dark:bg-gray-800/50 border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-400 hover:border-gray-400 dark:hover:border-gray-600'
               }`}
             >
               <Icon className="w-5 h-5" />
@@ -89,7 +89,7 @@ export default function SSLPage() {
         {/* Step 1: Certificate Information */}
         {currentStep === 1 && (
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-gray-800/50 to-gray-900/50 border-2 border-gray-700 rounded-xl p-8">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-gray-800/50 dark:to-gray-900/50 border-2 border-gray-200 dark:border-gray-700 rounded-xl p-8">
               <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
                 <Globe className="w-6 h-6 text-green-400" />
                 Step 1: Enter Certificate Information
@@ -118,7 +118,7 @@ export default function SSLPage() {
                     value={domain}
                     onChange={(e) => setDomain(e.target.value)}
                     placeholder="example.com"
-                    className="w-full p-3 bg-gray-900/50 border-2 border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
+                    className="w-full p-3 bg-gray-50 dark:bg-gray-900/50 border-2 border-gray-300 dark:border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
                   />
                 </div>
 
@@ -144,7 +144,7 @@ export default function SSLPage() {
                     value={organization}
                     onChange={(e) => setOrganization(e.target.value)}
                     placeholder="My Company"
-                    className="w-full p-3 bg-gray-900/50 border-2 border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
+                    className="w-full p-3 bg-gray-50 dark:bg-gray-900/50 border-2 border-gray-300 dark:border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
                   />
                 </div>
 
@@ -172,7 +172,7 @@ export default function SSLPage() {
                       onChange={(e) => setCountry(e.target.value.toUpperCase().slice(0, 2))}
                       placeholder="US"
                       maxLength={2}
-                      className="w-full p-3 bg-gray-900/50 border-2 border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
+                      className="w-full p-3 bg-gray-50 dark:bg-gray-900/50 border-2 border-gray-300 dark:border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
                     />
                   </div>
 
@@ -199,7 +199,7 @@ export default function SSLPage() {
                       placeholder="365"
                       min={1}
                       max={825}
-                      className="w-full p-3 bg-gray-900/50 border-2 border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
+                      className="w-full p-3 bg-gray-50 dark:bg-gray-900/50 border-2 border-gray-300 dark:border-gray-700 rounded-lg focus:border-green-500 focus:outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -228,7 +228,7 @@ export default function SSLPage() {
         {/* Step 2: See Certificate */}
         {currentStep === 2 && certificate && (
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-gray-800/50 to-gray-900/50 border-2 border-gray-700 rounded-xl p-8">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-gray-800/50 dark:to-gray-900/50 border-2 border-gray-200 dark:border-gray-700 rounded-xl p-8">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-2xl font-bold flex items-center gap-2">
                   <Shield className="w-6 h-6 text-green-400" />
@@ -259,7 +259,7 @@ export default function SSLPage() {
               <div className="flex gap-4 mt-8">
                 <button
                   onClick={() => setCurrentStep(1)}
-                  className="flex-1 py-3 bg-gray-700/50 hover:bg-gray-700 border border-gray-600 rounded-lg font-medium transition-colors"
+                  className="flex-1 py-3 bg-gray-100 dark:bg-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg font-medium transition-colors"
                 >
                   ← Back to Edit
                 </button>
@@ -278,7 +278,7 @@ export default function SSLPage() {
         {/* Step 3: How It Works */}
         {currentStep === 3 && (
           <div className="space-y-6">
-            <div className="bg-gradient-to-br from-gray-800/50 to-gray-900/50 border-2 border-gray-700 rounded-xl p-8">
+            <div className="bg-white dark:bg-gradient-to-br dark:from-gray-800/50 dark:to-gray-900/50 border-2 border-gray-200 dark:border-gray-700 rounded-xl p-8">
               <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
                 <BookOpen className="w-6 h-6 text-green-400" />
                 Step 3: How SSL/TLS Works
@@ -290,7 +290,7 @@ export default function SSLPage() {
               <div className="flex gap-4 mt-8">
                 <button
                   onClick={() => setCurrentStep(2)}
-                  className="flex-1 py-3 bg-gray-700/50 hover:bg-gray-700 border border-gray-600 rounded-lg font-medium transition-colors"
+                  className="flex-1 py-3 bg-gray-100 dark:bg-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg font-medium transition-colors"
                 >
                   ← Back to Certificate
                 </button>
