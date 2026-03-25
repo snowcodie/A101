@@ -10,7 +10,7 @@ export default function Home() {
           AlgoViz
         </h1>
         <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
-          Master algorithms through interactive visualizations and AI-powered code analysis
+          Developed as a personal pet project for experimentation and learning, and optimized for desktop environments to ensure the best user experience.
         </p>
         <div className="flex gap-4 justify-center">
           <Link

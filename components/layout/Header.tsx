@@ -16,7 +16,7 @@ export default function Header() {
 
       <div className="flex items-center gap-4">
         <a
-          href="https://github.com/yourusername/algo-visualizer"
+          href="https://github.com/snowcodie/A101.git"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
